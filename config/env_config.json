@@ -1,0 +1,20 @@
+{
+  "dev" : {
+    "base_url" : "https://this.is.dev.url",
+    "api_url" : "https://this/is.dev.api.url",
+    "username" : "dev_username",
+    "password" : "dev_password"
+  },
+  "qa" : {
+    "base_url" : "https://this.is.qa.url",
+    "api_url" : "https://this/is.qa.api.url",
+    "username" : "qa_username",
+    "password" : "qa_password"
+  },
+  "prod" : {
+    "base_url" : "https://this.is.prod.url",
+    "api_url" : "https://this/is.prod.api.url",
+    "username" : "prod_username",
+    "password" : "prod_password"
+  }
+}
